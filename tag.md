@@ -10,5 +10,10 @@ It also points to the commit object, along with metadata of user information.
 It requires **-a** in the command as below  
 ```bash
 git checkout main
-git tag -a v1.2 -m "annotated tag example"
+git tag -a v1.2 -m "annotated tag example"  
+```  
+
+**To see details about the commit in the tag:**  
+```bash
+git show v1.2
 ```
